@@ -1,1 +1,9 @@
-Welcome to the codingfactoryproj wiki!
+# Welcome to the coding factory project wiki!
+
+### create virtual environment
+
+(base) PS C:\Python\Webdeveloper\Flask-Web-Project> python -m venv venv
+(base) PS C:\Python\Webdeveloper\Flask-Web-Project> .\venv\Scripts\activate
+(venv) (base) PS C:\Python\Webdeveloper\Flask-Web-Project> 
+
+
